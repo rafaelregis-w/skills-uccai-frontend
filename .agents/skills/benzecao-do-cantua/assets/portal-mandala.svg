@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" fill="none">
+  <!-- Portal de energia entre seções — mandala horizontal -->
+  <!-- Cor: --gold-500 (#C4943B) + --gold-400 (#DAB96E) -->
+
+  <!-- Linha central -->
+  <line x1="10" y1="30" x2="190" y2="30" stroke="#C4943B" stroke-width="1"
+    stroke-dasharray="400" stroke-dashoffset="400" class="portal-line"/>
+
+  <!-- Mandala central -->
+  <circle cx="100" cy="30" r="12" stroke="#C4943B" stroke-width="1" fill="none" opacity="0.6"
+    stroke-dasharray="80" stroke-dashoffset="80" class="portal-line"/>
+  <circle cx="100" cy="30" r="6" stroke="#DAB96E" stroke-width="0.75" fill="none" opacity="0.4"
+    stroke-dasharray="40" stroke-dashoffset="40" class="portal-line"/>
+  <circle cx="100" cy="30" r="2" fill="#C4943B" opacity="0.8"/>
+
+  <!-- Pétalas (4 pontos cardeais) -->
+  <path d="M100 18L103 27L100 24L97 27Z" fill="#C4943B" opacity="0.5" class="portal-line"/>
+  <path d="M100 42L103 33L100 36L97 33Z" fill="#C4943B" opacity="0.5" class="portal-line"/>
+  <path d="M88 30L97 27L94 30L97 33Z" fill="#C4943B" opacity="0.5" class="portal-line"/>
+  <path d="M112 30L103 27L106 30L103 33Z" fill="#C4943B" opacity="0.5" class="portal-line"/>
+
+  <!-- Pontos laterais -->
+  <circle cx="40" cy="30" r="1.5" fill="#C4943B" opacity="0.4"/>
+  <circle cx="60" cy="30" r="1" fill="#DAB96E" opacity="0.3"/>
+  <circle cx="140" cy="30" r="1" fill="#DAB96E" opacity="0.3"/>
+  <circle cx="160" cy="30" r="1.5" fill="#C4943B" opacity="0.4"/>
+</svg>

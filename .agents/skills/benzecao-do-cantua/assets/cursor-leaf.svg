@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" fill="none">
+  <!-- Folha dourada sagrada — cursor customizado -->
+  <!-- Cor: --gold-400 (#DAB96E) -->
+  <path d="M16 3C16 3 6 10.2 6 18.2C6 23.1 9.8 27 16 27C22.2 27 26 23.1 26 18.2C26 10.2 16 3 16 3Z"
+    fill="#DAB96E" opacity="0.92"/>
+  <path d="M16 7.4V22.6M12.2 15.6C14.1 13.6 15.3 10.8 16 7.4"
+    stroke="rgba(245,237,224,0.65)" stroke-width="1" fill="none"/>
+</svg>

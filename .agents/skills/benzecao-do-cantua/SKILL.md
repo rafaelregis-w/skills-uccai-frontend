@@ -1,93 +1,180 @@
 ---
 name: benzecao-do-cantua
 description: >
-  Cria o site imersivo da Benzecao do Cantua. Use SEMPRE que o usuario pedir
-  para construir, criar, montar ou atualizar o site da Benzecao, site da Gi,
-  site do Cantua, site espiritual, site de benzecao, site scroll-driven com
-  video, site com frames de video, landing page da Gi, site imersivo com
-  animacoes, ou qualquer projeto relacionado ao Cantua, benzedeira Gi, ou
-  jardim sagrado digital. Tambem acione quando mencionar "7 camadas",
-  "frames de video em canvas", "cursor sagrado", ou "particulas vaga-lumes".
+  Cria o site imersivo da Benzeção do Cantuá — Future Medieval sagrado com
+  6 vídeos scrubbed Apple-style (video.currentTime + ScrollTrigger), seções
+  pinadas com choreografia, 7 sistemas mágicos, estética de manuscrito
+  iluminado digital, conversão WhatsApp. Use esta skill sempre que o pedido
+  envolver construir, melhorar, refatorar ou corrigir o site da Benzeção,
+  da Mestra Gi, da landing espiritual ou do Jardim Sagrado Digital —
+  mesmo que o usuário não mencione "skill".
 ---
 
-# Benzecao do Cantua — Jardim Sagrado Digital
+# Benzeção do Cantuá — Grimório de Criação
 
-Site imersivo scroll-driven para a **Benzecao do Cantua**, experiencia de cura espiritual conduzida por **Gi**, benzedeira brasileira. O conceito criativo e o de um **Jardim Sagrado Digital** — cada elemento do site faz parte de um jardim vivo e sagrado:
+## Visão
 
-- **Cursor** = folha dourada que gira suavemente seguindo o mouse, deixando rastro de luz
-- **Particulas** = vaga-lumes sagrados flutuando para cima como bencaos
-- **Clique** = plantar uma semente de luz — um SVG (folha, flor, borboleta, passaro) cresce, brilha e dissolve
-- **Scroll** = caminhar mais fundo no jardim, mais fundo na experiencia espiritual
-- **Frames** = 3 videos da Gi contam a jornada: meditacao -> despertar -> convite
-- **Audio** = tambores suaves + sons da natureza em loop hipnotico, volume reage ao scroll
-- **Secoes escuras** = entrar em uma caverna/templo dentro do jardim
-- **CTA** = o chamado no coracao do jardim — formulario de inscricao
+**Future Medieval Sagrado** — o ancestral encontra o digital.
+O site parece um manuscrito iluminado que ganhou vida: bordas douradas
+ornamentais, tipografia cerimonial (Cinzel Decorative), vídeos que avançam
+frame-a-frame com o scroll (como apple.com), seções pinadas com choreografia
+interna, e 7 sistemas mágicos de interação.
 
-Este skill e **autossuficiente** — contem TODAS as instrucoes necessarias para construir o site completo.
+**Benchmark:**
+- apple.com/iphone — scrubbed video, pinning, choreografia
+- Manuscritos iluminados medievais — bordas, tipografia, dourado sobre pergaminho
+- linear.app — glassmorphism elegante
+- Awwwards winners — nível de polish esperado
 
----
+## Os 7 Sistemas Mágicos
 
-## Objetivo
+| # | Sistema | Elemento | Inspiração |
+|---|---------|----------|------------|
+| 1 | Trilha de Luz | Cursor + trail dourado | Mão da benzedeira |
+| 2 | Vaga-lumes Sagrados | Partículas flutuantes | Jardim sagrado vivo |
+| 3 | Sementes de Luz | Mandalas SVG no clique | Plantar intenção |
+| 4 | Portais de Energia | Mandala SVG entre seções | Portais do ritual |
+| 5 | Revelação Canalizada | Text split char/word | Mensagens de outro plano |
+| 6 | Cards Consagrados | 3D tilt + border glow | Objetos sagrados |
+| 7 | Botão Magnético | CTA com pull + pulse | Chamado da benzeção |
 
-Entregar um site funcional composto por:
-- `index.html` — estrutura completa com loader ritual, hero, canvas, secoes, modal sagrado
-- `css/style.css` — estilos premium com paleta verde+dourado, responsivo, acessivel
-- `js/app.js` — 7 camadas de interacao (frames, GSAP, cursor, particulas, audio, cliques, descobriveis)
-- `frames/` — 150-300 frames WebP extraidos dos 3 videos MP4 em `videos/`
+## Ordem de Leitura
 
-O site deve ser servivel via `python -m http.server 8000`, funcionar em desktop e mobile, e fazer o visitante sentir que entrou num jardim sagrado vivo.
+Leia TODOS antes de editar código:
 
----
+1. `SKILL.md` — visão, sistemas, estrutura, **resumo crítico**
+2. `fundacao.md` — produto, paleta, arco emocional, 6 vídeos
+3. `preparacao.md` — assets, HTML hooks, scrubbed video setup
+4. `estilo.md` — CSS: Future Medieval, glassmorphism, animações
+5. `js-core.md` — GSAP: scrubbed video, pins, timelines
+6. `js-interacoes.md` — 7 sistemas mágicos
+7. `js-audio-detalhes.md` — Jardim Sonoro, modal, WhatsApp, checklist
 
-## IMPORTANTE: Ordem de Execucao Obrigatoria
+## Pre-Flight Check (OBRIGATÓRIO)
 
-Este skill esta dividido em 6 arquivos. Voce **DEVE ler TODOS os arquivos na ordem abaixo ANTES de comecar qualquer trabalho**. Nao pule nenhum arquivo. Cada arquivo contem instrucoes essenciais que dependem dos anteriores:
+ANTES de escrever qualquer código, verificar TODOS os itens:
 
-| # | Arquivo | Conteudo |
-|---|---------|----------|
-| 1 | [01-fundacao.md](01-fundacao.md) | Input, Checklist Premium (25 itens), Paleta de Cores, Estrutura das 8 Secoes, Distribuicao de Scroll com silencios dramaticos |
-| 2 | [02-preparacao.md](02-preparacao.md) | Steps 1-4: Analise de video (ffprobe), extracao de frames (ffmpeg), scaffold, HTML completo com loader ritual e hero parallax |
-| 3 | [03-estilo.md](03-estilo.md) | Step 5: CSS completo com breathing animations, modal sagrado, reduced motion |
-| 4 | [04-js-core.md](04-js-core.md) | Steps 6a-6i: Device detection, loader ritual, first touch, Lenis, canvas com frame interpolation, crescendo emocional, animacoes, hero parallax |
-| 5 | [05-js-interacoes.md](05-js-interacoes.md) | Steps 6j-6l: Cursor folha dourada com breathing, particulas reativas ao scroll e idle, cliques sementes de luz |
-| 6 | [06-js-audio-detalhes.md](06-js-audio-detalhes.md) | Steps 6m-6p: Audio com crescendo, modal sagrado, descobriveis, init + referencias + anti-padroes + troubleshooting |
+- [ ] Li SKILL.md completo (incluindo Resumo Crítico abaixo)
+- [ ] Li fundacao.md (paleta, 6 atos, arco emocional)
+- [ ] Li preparacao.md (HTML hooks, scaffold, vídeo setup)
+- [ ] Li estilo.md (CSS Future Medieval, glassmorphism)
+- [ ] Li js-core.md (GSAP scrubbed video, pins, timelines)
+- [ ] Li js-interacoes.md (7 sistemas mágicos)
+- [ ] Li js-audio-detalhes.md (Jardim Sonoro, modal)
+- [ ] Rodei `bash .agents/skills/benzecao-do-cantua/scripts/audit-skill.sh`
+- [ ] Sei quantos vídeos existem no disco
+- [ ] Sei a paleta atual (9 cores, ver Resumo Crítico)
 
-Somente apos ler TODOS os 6 arquivos, comece a construir seguindo os steps na ordem em que aparecem.
+**Se QUALQUER item falhar → PARAR e resolver antes de prosseguir.**
+Nunca codificar sem completar o pre-flight.
 
----
+## Resumo Crítico (sempre em contexto)
 
-## Regras
+Informações que NÃO PODEM estar erradas. Mesmo sem ler outros arquivos,
+este resumo previne erros graves. Para detalhes, ler arquivo correspondente.
 
-### NUNCA faca
-- NUNCA use `innerHTML` ou template literals HTML — use `document.createElementNS` para SVG e `createElement` para HTML
-- NUNCA use branco puro `#FFFFFF` — sempre `#FDFCFA`
-- NUNCA use cores laranja, azul ou vermelho — paleta e APENAS verde + dourado + creme + terra
-- NUNCA faca audio autoplay — inicie na primeira interacao do usuario
-- NUNCA repita o mesmo tipo de animacao em secoes consecutivas
-- NUNCA prossiga sem ffmpeg/ffprobe instalados — avise o usuario
+### Paleta Ancestral Cerimonial
+| Hex | Nome | Uso |
+|-----|------|-----|
+| `#0A1610` | Verde abismo | Fundo profundo |
+| `#1A3328` | Verde cerimonial | Dominante 40% |
+| `#4A7A62` | Verde sálvia | Apoio, transições |
+| `#C4943B` | Ouro envelhecido | Acento luz 15% |
+| `#DAB96E` | Ouro claro | Brilhos, glow, trail |
+| `#B8602A` | Terracota viva | Acento calor 10% |
+| `#7A3D20` | Mogno ritual | Stats, overlays |
+| `#F5EDE0` | Creme ritual | Tipografia 25% |
+| `#1E140D` | Raiz profunda | Contraste 10% |
 
-### SEMPRE faca
-- SEMPRE use `#D4A043` (dourado) para CTA, titulos e destaques
-- SEMPRE desative cursor customizado no mobile
-- SEMPRE aplique cross-fade de 10 frames nas fronteiras entre videos
-- SEMPRE implemente `prefers-reduced-motion` para acessibilidade
-- SEMPRE sirva via HTTP (nunca `file://`)
-- SEMPRE carregue frames em 2 fases (10 primeiros rapido, resto em background)
+Nunca #FFFFFF. Nunca violeta/roxo/azul. Ouro = luz. Terracota = calor.
 
-### Tratamento de erros
-- Se os videos MP4 nao existirem em `videos/`, pergunte ao usuario onde estao
-- Se ffmpeg falhar, mostre o erro e sugira reinstalar
-- Se o dispositivo for fraco (< 2 cores), desative particulas e cursor customizado automaticamente
-- Se o audio nao tocar (browser bloqueia), falhe silenciosamente — nao quebre o site
+### Técnica de Vídeo
+- 6 `<video>` scrubbed: `video.currentTime = scrollProgress * duration`
+- Cada seção PINNED com ScrollTrigger (`scrub: 0.5`, `pin: true`)
+- Vídeos NÃO autoplay — `pause()` no init, scroll controla currentTime
+- Background = SOMENTE vídeos scrubbed (nunca imagem JPG como fundo)
 
----
+### Estilo
+- **Future Medieval**: Cinzel Decorative (títulos ato) + Cormorant Garamond + Outfit
+- Glassmorphism pontual como vidro de vitral (nunca véu opaco)
+- Bordas ornamentais SVG douradas (`assets/ornate-border.svg`)
+- Iluminuras digitais (drop cap com glow dourado)
 
-## Casos de Teste
+### Áudio — Jardim Sonoro (2 camadas)
+- **Camada 1:** `ambient.mp3` loop, opt-in via botão "Som", Web Audio API, gain fade
+- **Camada 2:** `click-bell/bird/wind.mp3` aleatório nos cliques (sementes de luz)
+- Nunca autoplay audível. AudioContext no primeiro gesto.
 
-Prompts que DEVEM acionar esta skill:
+### 7 Sistemas Mágicos (resumo)
+1. Cursor + trail dourado (desktop only)
+2. Partículas vaga-lumes (canvas, reagem ao scroll)
+3. Sementes de luz + som sagrado no clique
+4. Portais mandala SVG entre seções
+5. Text split char/word (revelação canalizada)
+6. Cards 3D tilt + border glow terracota
+7. Botão magnético CTA "QUERO BENZER"
 
-1. "Construa o site da Benzecao do Cantua usando os videos na pasta videos/"
-2. "Cria o site da Gi com as 7 camadas de interacao"
-3. "Monta o site scroll-driven do Cantua com os frames dos videos"
+## Referências (carregar sob demanda)
 
-Resultado esperado: site funcional com `index.html`, `style.css`, `app.js` e pasta `frames/`, servivel via HTTP, com todas as 7 camadas ativas em desktop e versao simplificada no mobile.
+| Precisa de... | Leia |
+|---------------|------|
+| Estilo Future Medieval | `references/future-medieval-guide.md` |
+| Receitas GSAP | `references/gsap-patterns.md` |
+| Técnica scrubbed video | `references/scroll-video-technique.md` |
+| CSS scroll-driven nativo | `references/css-scroll-animations.md` |
+| Design tokens / paleta | `references/palette-tokens.md` |
+| Checklist de qualidade | `references/quality-checklist.md` |
+
+## Assets Prontos
+
+| Asset | Arquivo | Uso |
+|-------|---------|-----|
+| Borda ornamental | `assets/ornate-border.svg` | Glass panels (cantos) |
+| Portal mandala | `assets/portal-mandala.svg` | Divisor entre seções |
+| Sementes de luz | `assets/seed-variations.svg` | 6 variações para clique |
+| Cursor folha | `assets/cursor-leaf.svg` | Cursor desktop |
+| Template seção | `assets/template-section.html` | HTML de referência |
+
+## Scripts de Validação
+
+| Script | Comando | O que faz |
+|--------|---------|-----------|
+| `scripts/audit-skill.sh` | `bash scripts/audit-skill.sh` | **Auditoria completa**: skill vs código |
+| `scripts/validate-colors.sh` | `bash scripts/validate-colors.sh` | Busca hex antigos |
+| `scripts/check-assets.sh` | `bash scripts/check-assets.sh` | Verifica vídeos e fotos |
+| `scripts/count-lines.sh` | `bash scripts/count-lines.sh` | Checa limite 500 linhas |
+
+## Arquitetura
+
+```
+Intro veil → Header fixo (CTA WhatsApp + mute + menu)
+  → 6 seções pinadas, cada uma com:
+      → <video> scrubbed (currentTime = scrollProgress * duration)
+      → Overlay gradiente
+      → Conteúdo (text split, reveals, stats, CTAs)
+      → Portal mandala entre seções
+  → Footer → Modal (form → WhatsApp)
+  → Camadas fixas: partículas canvas + cursor trail (desktop)
+```
+
+## Constraints
+
+1. WhatsApp = CTA principal; modal = secundário, sempre leva ao WhatsApp
+2. Áudio Jardim Sonoro: 2 camadas (ambient opt-in + cliques sagrados automáticos), nunca autoplay
+3. SVG dinâmico usa `createElementNS` (nunca innerHTML)
+4. Sem framework, sem bundler — vanilla + CDN (Lenis, GSAP)
+5. 6 `<video>` nativos scrubbed (currentTime, não autoplay)
+6. Background visual = exclusivamente vídeos scrubbed. Fotos são conteúdo editorial
+   opcional dentro de glass panels, NUNCA backgrounds
+6. Glassmorphism pontual, nunca véu opaco sobre vídeo
+7. Mobile: sem cursor/trail, partículas reduzidas, pins simplificados
+8. `prefers-reduced-motion`: vídeo parado no frame 0, sem animações
+9. Máximo 500 linhas por arquivo; excesso → mover para `references/`
+
+## Auto-melhoria
+
+1. **Antes de entregar:** rodar `scripts/validate-colors.sh` + `scripts/check-assets.sh`
+2. **Após construir:** rodar `scripts/count-lines.sh`
+3. **Self-assessment:** Se não parecer Awwwards-worthy, refazer
+4. **Gap na skill:** resolver → comentar `[SKILL-GAP]` → atualizar skill → informar
+5. **Correção do usuário:** atualizar skill + references ANTES de concluir

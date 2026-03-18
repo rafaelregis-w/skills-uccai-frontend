@@ -1,0 +1,73 @@
+<!--
+  Template de seção com todos os data attributes necessários.
+  Copiar e adaptar para cada ato do site.
+
+  data-video-scrub: seção com vídeo scrubbed (Apple-style)
+  data-pin: seção pinada durante scroll
+  data-reveal: tipo de entrada (up, left, right, scale)
+  data-split: tipo de text split (char, word)
+  data-glow: texto com glow dourado (quotes espirituais)
+  data-speed: velocidade parallax (0.5 = lento, 1.5 = rápido)
+  data-portal: divisor com animação de portal
+  data-magnetic: botão com efeito magnético
+  data-stat-index: índice no array proofStats da config
+  data-whatsapp-link: abre WhatsApp com mensagem padrão
+  data-open-modal: abre modal secundário
+-->
+
+<!-- ===== ATO COM VÍDEO SCRUBBED ===== -->
+<section class="act" id="ato-N" data-video-scrub data-pin>
+  <!-- Vídeo de fundo (scrubbed via scroll) -->
+  <video
+    class="act__video"
+    src="videos/videoN.mp4"
+    playsinline
+    muted
+    preload="auto"
+  ></video>
+
+  <!-- Overlay gradiente sobre vídeo -->
+  <div class="act__overlay"></div>
+
+  <!-- Conteúdo sobre o vídeo -->
+  <div class="act__content">
+    <!-- Título de ato (Future Medieval) -->
+    <h2 class="act-title">
+      <span class="act-label">Ato N</span>
+      <span class="act-name" data-split="char">Título da Seção</span>
+    </h2>
+
+    <!-- Glass panel com borda ornamental -->
+    <div class="glass-panel glass-panel--ornate" data-reveal="up">
+      <p class="illuminated-cap">
+        Texto do conteúdo com drop cap iluminada...
+      </p>
+    </div>
+
+    <!-- Quote espiritual com glow -->
+    <blockquote data-split="word" data-glow data-reveal="up">
+      "Seja luz para o mundo e não espere que o mundo seja luz para você"
+    </blockquote>
+
+    <!-- Stats com contadores -->
+    <div class="stats-grid" data-reveal="up">
+      <div class="stat-card">
+        <span class="stat-card__value" data-stat-index="0">0</span>
+        <span class="stat-card__label">anos de benzeção</span>
+      </div>
+    </div>
+
+    <!-- CTA magnético -->
+    <a href="#" data-whatsapp-link data-magnetic class="btn-primary magnetic-btn">
+      QUERO BENZER
+    </a>
+  </div>
+</section>
+
+<!-- ===== PORTAL ENTRE SEÇÕES ===== -->
+<div class="portal-divider" data-portal>
+  <!-- Usar assets/portal-mandala.svg inline ou via <use> -->
+  <svg viewBox="0 0 200 60" class="portal-svg">
+    <!-- conteúdo do portal-mandala.svg -->
+  </svg>
+</div>

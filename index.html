@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Benzeção do Cantuá — Mestra Gislaine Wahbe</title>
+  <meta
+    name="description"
+    content="Benzeção Sagrada do Cantuá com a Mestra Gislaine Wahbe para famílias, bebês, grávidas e pessoas de todas as idades que desejam equilíbrio energético, acolhimento e renovação espiritual."
+  >
+  <link
+    rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23102116'/%3E%3Cpath d='M32 10C32 10 16 22 16 34.5C16 42.5 22.3 49 32 49C41.7 49 48 42.5 48 34.5C48 22 32 10 32 10Z' fill='%23D4A043'/%3E%3Cpath d='M32 18V42M26 29C29 26 31 22 32 18' stroke='%23FDFCFA' stroke-width='2'/%3E%3C/svg%3E"
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#experience">Pular para o conteúdo</a>
+
+  <div class="intro-veil" id="intro-veil" aria-hidden="true">
+    <p class="intro-veil__label">Jardim Sagrado Digital</p>
+    <p class="intro-veil__brand">Benzeção do Cantuá</p>
+  </div>
+
+  <div class="video-stage" aria-hidden="true">
+    <video
+      class="bg-video is-active"
+      data-stage-video="0"
+      autoplay
+      muted
+      loop
+      playsinline
+      preload="auto"
+      poster="fotos/2gi.jpg"
+    >
+      <source src="videos/video1.mp4" type="video/mp4">
+    </video>
+    <video
+      class="bg-video"
+      data-stage-video="1"
+      autoplay
+      muted
+      loop
+      playsinline
+      preload="metadata"
+      poster="fotos/2gi.jpg"
+    >
+      <source src="videos/video2.mp4" type="video/mp4">
+    </video>
+    <video
+      class="bg-video"
+      data-stage-video="2"
+      autoplay
+      muted
+      loop
+      playsinline
+      preload="metadata"
+      poster="fotos/1gi.jpg"
+    >
+      <source src="videos/video3.mp4" type="video/mp4">
+    </video>
+    <div class="video-stage__wash"></div>
+    <div class="video-stage__mesh"></div>
+  </div>
+
+  <canvas id="particles" aria-hidden="true"></canvas>
+  <div id="cursor-aura" aria-hidden="true"></div>
+  <div id="custom-cursor" aria-hidden="true">
+    <svg viewBox="0 0 32 32" width="32" height="32" fill="none">
+      <path d="M16 3C16 3 6 10.2 6 18.2C6 23.1 9.8 27 16 27C22.2 27 26 23.1 26 18.2C26 10.2 16 3 16 3Z" fill="currentColor" opacity="0.92"/>
+      <path d="M16 7.4V22.6M12.2 15.6C14.1 13.6 15.3 10.8 16 7.4" stroke="rgba(245,237,224,0.65)" stroke-width="1"/>
+    </svg>
+  </div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#hero" aria-label="Ir para o início">Cantuá</a>
+
+    <nav class="desktop-nav" aria-label="Navegação principal">
+      <a href="#benzecao">A benzeção</a>
+      <a href="#mestra">Mestra Gi</a>
+      <a href="#formatos">Formatos</a>
+      <a href="#provas">Prova</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="ghost-button desktop-only" type="button" data-open-modal>
+        Receber agenda
+      </button>
+      <a class="primary-button" data-whatsapp-link href="#">
+        Quero benzer
+      </a>
+      <button
+        class="icon-button desktop-only"
+        id="audio-toggle"
+        data-audio-toggle
+        type="button"
+        aria-pressed="false"
+        aria-label="Ativar áudio ambiente"
+      >
+        Som
+      </button>
+      <button
+        class="menu-toggle mobile-only"
+        id="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="mobile-nav"
+      >
+        Menu
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-nav" id="mobile-nav" hidden>
+    <nav class="mobile-nav__panel" aria-label="Navegação mobile">
+      <a href="#benzecao" data-close-menu>A benzeção</a>
+      <a href="#mestra" data-close-menu>Mestra Gi</a>
+      <a href="#formatos" data-close-menu>Formatos</a>
+      <a href="#provas" data-close-menu>Prova</a>
+      <a href="#quero-benzer" data-close-menu>Quero benzer</a>
+      <button class="ghost-button" type="button" data-open-modal>
+        Receber agenda
+      </button>
+      <button class="ghost-button" type="button" id="audio-toggle-mobile" data-audio-toggle aria-pressed="false">
+        Som ambiente
+      </button>
+    </nav>
+  </div>
+
+  <main id="experience">
+    <section class="hero" id="hero">
+      <div class="content-wrap hero-grid">
+        <div class="hero-copy">
+          <p class="section-kicker" data-reveal="up">Benzeção Sagrada do Cantuá</p>
+          <div class="hero-meta-row" data-reveal="up">
+            <span class="next-date-pill" data-next-date>Próxima agenda</span>
+            <span class="meta-pill">Goiânia e todo o Brasil</span>
+          </div>
+          <h1 class="hero-title" data-reveal="up">
+            Um chamado de fé, natureza e acolhimento para sua alma florescer.
+          </h1>
+          <p class="hero-lead" data-reveal="up">
+            Para famílias, bebês, grávidas e pessoas de todas as idades que desejam
+            equilíbrio energético, purificação da alma e renovação espiritual com a
+            Mestra Gislaine Wahbe.
+          </p>
+          <div class="cta-row" data-reveal="up">
+            <a class="primary-button primary-button--hero" data-whatsapp-link href="#">
+              Quero benzer no WhatsApp
+            </a>
+            <button class="ghost-button ghost-button--hero" type="button" data-open-modal>
+              Receber próxima agenda
+            </button>
+          </div>
+          <div class="hero-proof" data-reveal="up">
+            <span>15+ anos de atividade espiritual</span>
+            <span>500+ páginas de mensagens canalizadas</span>
+            <span>Guiada por Mãe Maria Benedita</span>
+          </div>
+        </div>
+
+        <aside class="hero-side-card glass-panel" data-reveal="left">
+          <p class="hero-side-card__label">Frase-símbolo</p>
+          <blockquote class="hero-side-card__quote">
+            “Seja luz para o mundo e não espere que o mundo seja luz para você.”
+          </blockquote>
+          <p class="hero-side-card__source">Mãe Maria Benedita</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="story-section" id="benzecao">
+      <div class="content-wrap split-grid">
+        <article class="plate glass-panel" data-reveal="left">
+          <p class="section-kicker">01 / O que é a benzeção</p>
+          <h2 class="section-title">
+            O fluído energético do universo encontra um corpo consagrado para acolher o seu.
+          </h2>
+          <p class="section-body">
+            A benzeção é o direcionamento do fluído energético do universo através de uma
+            pessoa consciente e consagrada, promovendo equilíbrio energético, harmonização
+            e renovação espiritual.
+          </p>
+          <p class="section-body">
+            No Cantuá, esse encontro acontece com plantas sagradas, perfumes, mandalas de
+            limpeza e uma condução que respeita a sua história, o seu tempo e a sua fé.
+          </p>
+        </article>
+
+        <aside class="ritual-panel" data-reveal="right">
+          <p class="ritual-panel__eyebrow">Elementos do ritual</p>
+          <ul class="ritual-list">
+            <li>Arruda, guiné e folha de mangueira</li>
+            <li>Perfumes e mandalas de limpeza</li>
+            <li>Acolhimento para famílias, bebês e grávidas</li>
+            <li>Uma experiência de autoconhecimento e purificação</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="story-section story-section--authority" id="mestra">
+      <div class="content-wrap authority-grid">
+        <figure class="portrait-card" data-reveal="left">
+          <img src="fotos/1gi.jpg" alt="Mestra Gislaine Wahbe em gesto de acolhimento">
+        </figure>
+
+        <article class="plate plate--warm" data-reveal="right">
+          <p class="section-kicker">02 / Quem é a Mestra Gi</p>
+          <h2 class="section-title">
+            Consagrada ainda na infância, ela transformou a própria missão em serviço espiritual.
+          </h2>
+          <p class="section-body">
+            Gislaine Wahbe foi consagrada por sua avó Sinhá na cachoeira e, desde então,
+            dedica sua vida a benzimentos, formações espirituais e ao cuidado de pessoas
+            que buscam fé, disciplina emocional e alinhamento com a própria missão.
+          </p>
+          <ul class="authority-list">
+            <li>Benzedeira consagrada em Goiânia e em todo o Brasil</li>
+            <li>Mentora espiritual guiada pela preta velha Mãe Maria Benedita</li>
+            <li>Autora de livros, mensagens espirituais e ferramentas de autoconhecimento</li>
+            <li>Responsável pela formação de outros benzedeiros no Curso Benzeção do Cantuá</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="story-section story-section--formats" id="formatos">
+      <div class="content-wrap">
+        <div class="section-heading-block" data-reveal="up">
+          <p class="section-kicker">03 / Formatos da benzeção</p>
+          <h2 class="section-title">
+            Um mesmo chamado espiritual com cuidados diferentes para cada momento da vida.
+          </h2>
+          <p class="section-body section-body--wide">
+            Benzer é uma atividade livre, voltada para acolher o que você, sua família
+            e seu coração pedem agora.
+          </p>
+        </div>
+
+        <div class="format-grid">
+          <article class="format-card glass-panel" data-reveal="left">
+            <p class="format-card__eyebrow">Individual</p>
+            <h3>Um reencontro íntimo com a sua energia.</h3>
+            <p>Para quem deseja um mergulho pessoal de limpeza, alinhamento e renovação da alma.</p>
+          </article>
+
+          <article class="format-card glass-panel" data-reveal="up">
+            <p class="format-card__eyebrow">Familiar</p>
+            <h3>Quando o cuidado precisa abraçar a casa inteira.</h3>
+            <p>Uma condução pensada para harmonizar vínculos, ambientes e o campo energético da família.</p>
+          </article>
+
+          <article class="format-card glass-panel" data-reveal="up">
+            <p class="format-card__eyebrow">Bebês</p>
+            <h3>Delicadeza, proteção e benção desde o início da vida.</h3>
+            <p>Uma experiência suave e amorosa para acolher os pequenos com presença e proteção.</p>
+          </article>
+
+          <article class="format-card glass-panel" data-reveal="right">
+            <p class="format-card__eyebrow">Grávidas</p>
+            <h3>Mãe e bebê sob um mesmo campo de luz.</h3>
+            <p>Um momento de fortalecimento espiritual, descanso interno e bênção para a gestação.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="story-section story-section--proof" id="provas">
+      <div class="content-wrap">
+        <div class="proof-grid">
+          <article class="plate glass-panel" data-reveal="left">
+            <p class="section-kicker">04 / Prova e confiança</p>
+            <h2 class="section-title">
+              Uma trajetória espiritual que já formou obra, ferramentas e memória viva.
+            </h2>
+            <p class="section-body">
+              A força da benzeção da Mestra Gi não se apoia em promessas vazias. Ela se apoia
+              em tempo de prática, obra escrita, formação espiritual e no acolhimento de quem
+              já atravessou esse jardim sagrado.
+            </p>
+          </article>
+
+          <div class="stats-grid" data-reveal="right">
+            <article class="stat-card">
+              <span class="stat-card__value" data-stat-number data-stat-index="0">0</span>
+              <span class="stat-card__suffix" data-stat-suffix></span>
+              <span class="stat-card__label" data-stat-label></span>
+            </article>
+            <article class="stat-card">
+              <span class="stat-card__value" data-stat-number data-stat-index="1">0</span>
+              <span class="stat-card__suffix" data-stat-suffix></span>
+              <span class="stat-card__label" data-stat-label></span>
+            </article>
+            <article class="stat-card">
+              <span class="stat-card__value" data-stat-number data-stat-index="2">0</span>
+              <span class="stat-card__suffix" data-stat-suffix></span>
+              <span class="stat-card__label" data-stat-label></span>
+            </article>
+            <article class="stat-card">
+              <span class="stat-card__value" data-stat-number data-stat-index="3">0</span>
+              <span class="stat-card__suffix" data-stat-suffix></span>
+              <span class="stat-card__label" data-stat-label></span>
+            </article>
+          </div>
+        </div>
+
+        <div class="quote-band" data-reveal="up">
+          <p>
+            Fé não é pressa. Fé é presença, disciplina e abertura para receber.
+          </p>
+        </div>
+
+        <div class="testimonial-grid">
+          <article class="testimonial-card glass-panel" data-reveal="left" data-testimonial-index="0">
+            <p class="testimonial-card__quote" data-testimonial-quote></p>
+            <p class="testimonial-card__author" data-testimonial-author></p>
+          </article>
+          <article class="testimonial-card glass-panel" data-reveal="right" data-testimonial-index="1">
+            <p class="testimonial-card__quote" data-testimonial-quote></p>
+            <p class="testimonial-card__author" data-testimonial-author></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="story-section story-section--cta" id="quero-benzer">
+      <div class="content-wrap">
+        <article class="final-call glass-panel" data-reveal="up">
+          <p class="section-kicker">05 / O chamado</p>
+          <h2 class="section-title">
+            Garanta sua vaga para a próxima data disponível e venha receber a benzeção.
+          </h2>
+          <p class="section-body section-body--wide">
+            Vá com a família, vá com amigos, vá com você e Deus. A fé é a chave para se
+            abrir ao cuidado espiritual e permitir que a transformação encontre espaço.
+          </p>
+          <div class="cta-row cta-row--final">
+            <a class="primary-button primary-button--hero" data-whatsapp-link href="#">
+              Quero benzer agora
+            </a>
+            <button class="ghost-button ghost-button--hero" type="button" data-open-modal>
+              Pedir agenda por mensagem
+            </button>
+          </div>
+          <p class="final-call__note" data-next-date></p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="content-wrap footer-grid">
+      <div>
+        <p class="site-footer__brand">Benzeção do Cantuá</p>
+        <p class="site-footer__text">
+          Uma experiência espiritual conduzida pela Mestra Gislaine Wahbe com fé,
+          acolhimento e natureza.
+        </p>
+      </div>
+      <div>
+        <a class="site-footer__link" data-whatsapp-link href="#">Falar no WhatsApp</a>
+        <button class="site-footer__link site-footer__button" type="button" data-open-modal>
+          Receber agenda
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-shell" id="agenda-modal" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div
+      class="modal-card"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="agenda-modal-title"
+    >
+      <button class="modal-close" type="button" data-close-modal aria-label="Fechar modal">
+        Fechar
+      </button>
+      <p class="section-kicker">Receber agenda</p>
+      <h2 class="modal-title" id="agenda-modal-title">
+        Conte o que você busca e leve a conversa para o WhatsApp.
+      </h2>
+      <p class="modal-body">
+        Esse formulário é leve e sem backend. Ao enviar, nós montamos a mensagem com
+        seus dados e abrimos o WhatsApp para você continuar o atendimento.
+      </p>
+
+      <form class="modal-form" id="agenda-form">
+        <label class="form-field">
+          <span>Nome</span>
+          <input type="text" name="nome" placeholder="Seu nome completo" required>
+        </label>
+
+        <label class="form-field">
+          <span>WhatsApp</span>
+          <input type="tel" name="whatsapp" placeholder="(62) 99999-9999" required>
+        </label>
+
+        <label class="form-field">
+          <span>O que te trouxe até aqui?</span>
+          <textarea name="motivo" rows="4" placeholder="Família, gravidez, bebê, limpeza espiritual, acolhimento..." required></textarea>
+        </label>
+
+        <button class="primary-button primary-button--block" type="submit">
+          Enviar pedido de agenda
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

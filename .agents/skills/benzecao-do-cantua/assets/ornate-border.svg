@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <!-- Canto ornamental estilo iluminura medieval -->
+  <!-- Cor: --gold-500 (#C4943B) -->
+  <path d="M4 44V28C4 14 14 4 28 4H44" stroke="#C4943B" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  <path d="M4 44V34C4 18 18 4 34 4H44" stroke="#C4943B" stroke-width="0.75" fill="none" opacity="0.5" stroke-linecap="round"/>
+  <!-- Voluta superior -->
+  <circle cx="44" cy="4" r="2.5" fill="#C4943B" opacity="0.8"/>
+  <circle cx="44" cy="4" r="1" fill="#DAB96E"/>
+  <!-- Voluta inferior -->
+  <circle cx="4" cy="44" r="2.5" fill="#C4943B" opacity="0.8"/>
+  <circle cx="4" cy="44" r="1" fill="#DAB96E"/>
+  <!-- Detalhe folha no canto -->
+  <path d="M8 40C8 40 12 36 16 36C12 32 8 28 8 28" stroke="#C4943B" stroke-width="0.75" fill="none" opacity="0.6" stroke-linecap="round"/>
+  <path d="M40 8C40 8 36 12 36 16C32 12 28 8 28 8" stroke="#C4943B" stroke-width="0.75" fill="none" opacity="0.6" stroke-linecap="round"/>
+  <!-- Ponto central decorativo -->
+  <path d="M24 20L26 24L24 28L22 24Z" fill="#C4943B" opacity="0.4"/>
+</svg>

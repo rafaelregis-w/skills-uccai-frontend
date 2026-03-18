@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 24" fill="none">
+  <!-- 6 variações de sementes de luz para sistema de clique -->
+  <!-- Cada semente em 24x24, espaçadas a cada 24px -->
+  <!-- Cor: --gold-500 (#C4943B) -->
+
+  <!-- Semente 1: Estrela 4 pontas -->
+  <path d="M12 2L14.5 9.5L22 12L14.5 14.5L12 22L9.5 14.5L2 12L9.5 9.5Z" fill="#C4943B"/>
+
+  <!-- Semente 2: Losango -->
+  <path d="M36 4L40 12L36 20L32 12Z" fill="#C4943B"/>
+
+  <!-- Semente 3: Estrela 6 pontas (Estrela de Davi / hexagrama) -->
+  <path d="M60 4L63 10L69 10L64.5 14L66 20L60 16.5L54 20L55.5 14L51 10L57 10Z" fill="#C4943B"/>
+
+  <!-- Semente 4: Cruz sagrada -->
+  <path d="M84 6L86 6L86 10L90 10L90 12L86 12L86 18L84 18L84 12L80 12L80 10L84 10Z" fill="#C4943B"/>
+
+  <!-- Semente 5: Flor de 4 pétalas -->
+  <path d="M108 6C108 6 112 8 112 12C112 8 116 6 116 6C116 6 114 10 114 12C114 10 118 12 118 12C118 12 114 14 114 12C114 14 116 18 116 18C116 18 112 16 112 12C112 16 108 18 108 18C108 18 110 14 110 12C110 14 106 12 106 12C106 12 110 10 110 12C110 10 108 6 108 6Z" fill="#C4943B"/>
+
+  <!-- Semente 6: Diamante de luz -->
+  <path d="M132 2L136 8L140 2L138 12L144 12L138 14L140 22L136 16L132 22L134 14L128 12L134 12Z" fill="#C4943B"/>
+</svg>
